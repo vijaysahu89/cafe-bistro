@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Bistro",
+  "description": "A premium, SEO-optimized mobile-first website for Cafe Bistro in Vadodara, featuring high-fidelity menus, instant reservation CTAs, reviews, interactive maps, and authentic local schemas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
